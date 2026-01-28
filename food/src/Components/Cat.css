@@ -1,0 +1,46 @@
+.heading-style{
+    color: rgb(6, 5, 5);
+    background-color: rgb(250, 220, 47);
+    height: 150px; 
+    width: 1000;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.image{
+    height: 100px;
+    width: 80px;
+    display: flex;
+    flex-direction: row;
+    
+}
+.button{
+    background-color: rgb(44, 207, 171);
+    width: 100px;
+    height: 50px;
+    
+}
+.options{
+    display: flex;
+    gap: 10px;
+}
+.search{
+    height: 50px;
+    width: 500px;
+    border-radius: 10px;
+    margin-left: 50px;
+    margin-right: 500px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.public{
+    display: flex;
+    flex-direction: row;
+    
+}
+.button1{
+    background-color: rgb(16, 129, 154);
+    width: 100px;
+    height: 50px;
+    
+}

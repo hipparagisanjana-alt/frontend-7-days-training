@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>DOM</title>
+    <style>
+        .main-container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+           background-color: black;
+           height: 100vh;
+
+        }
+        .cat-style{
+            height: 40vh;
+            width: 40vw;
+        }
+        .bulb-style{
+            height: 40vh;
+            width: 40vw;
+        }
+        .switch-on{
+            padding: 10px;
+            margin: 5px;
+            font-size: 30px;
+            border-radius: 10px;
+            background-color: green;
+        }
+        .switch-off{
+            padding: 10px;
+            margin: 5px;
+            font-size: 30px;
+            border-radius: 10px;
+            background-color: red;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+
+        <img src="https://www.shutterstock.com/image-photo/3-series-bare-light-bulbs-260nw-2528746959.jpg" alt="bulb-image" class="bulb-style" id="buldid">
+        <img src="https://i.natgeofe.com/n/548467d8-c5f1-4551-9f58-6817a8d2c45e/NationalGeographic_2572187_16x9.jpg?w=1200" alt="cat image" class="cat-style" id="catid">
+
+        <div>
+            <button class="switch-on" onclick="bulbon()">switch on</button>
+            <button class="switch-off" onclick="bulboff()">switch of</button>
+        </div>
+    </div>
+    
+    <script>
+        let bulbimage = document.getElementById("buldid");
+        let catimage = document.getElementById("catid");
+        console.log(bulbimage);
+        console.log(catimage);
+
+        function bulbon(){
+
+            bulbimage.src="https://www.shutterstock.com/image-photo/3-series-bare-light-bulbs-260nw-2528746959.jpg";
+            catimage.src="https://i.natgeofe.com/n/548467d8-c5f1-4551-9f58-6817a8d2c45e/NationalGeographic_2572187_16x9.jpg?w=1200";
+
+        }
+
+        function bulboff(){
+            bulbimage.src="https://www.shutterstock.com/image-photo/isolated-light-bulb-hanging-black-260nw-2375080455.jpg";
+            catimage.src="https://t4.ftcdn.net/jpg/02/64/41/73/360_F_264417349_JgK2KwhBMnxRZMq9WktffH2i4ZOuUyOe.jpg";
+        }
+    </script>
+</body>
+</html>
+</body>
+</html>

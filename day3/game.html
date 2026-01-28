@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        .point{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+           
+        }
+        .dot{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+           
+
+        }
+        .sanju{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body class="sanju">
+    <h1 class="dot">gusing game</h1>
+    <div class="point">
+    <input type="text" id="college">
+    <button onclick="submit()">submit</button>
+    </div>
+    <script>
+     const x = Math.ceil(Math.random()*100);
+        console.log("Random number is :",x);
+
+    let usernumber = document.getElementById("college");
+    let result = document.getElementById("dot");
+    console.log(usernumber);
+    function submit(){
+        console.log(usernumber.value);
+
+    if (x > usernumber.value) {
+            result.textContent="greter";
+        } else if (x < usernumber.value)
+         {
+            result.textContent="lower";
+        } 
+        else 
+        {
+            result.textContent="you win";
+        };
+    }
+
+    
+    </script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+.box-style{
+    border-color: black;
+    background-color: rgb(216, 224, 224);
+    height: 350px;
+    width: 250px;
+    gap: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px black;
+    margin-right: 20px;
+   
+}
+.box-style:hover{
+    box-shadow: 0 0 20px red;
+
+}
+.box{
+    gap: 10px;
+   
+     margin: 5px;
+}
+.college{
+   gap: 10px;
+     display: flex;
+
+}
+.nav{
+     height: 200px;
+    width: 250px;
+    border-color: black;
+    gap: 5px;
+    
+}
+.dot-style{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin: 5%;
+}
+.box2{
+     display: flex;
+    flex-direction: row;
+    gap: 5px;
+     margin: 5%;
+}
+.collect{
+    justify-content: center;
+    align-items: center;
+    
+}
+.sanju{
+    
+    flex-direction: row;
+    
+}
+.image-style{
+    height: 400px;
+    width: 500px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: row;
+    
+}
+.page-style{
+         justify-content: space-between;
+         display: flex;
+         flex-direction: row;
+         height: 250px;
+        background-color: rgb(142, 134, 134);
+       width: 1400px;
+      padding: 10%;
+}
+.pizza{
+    height: 150px;
+    width: 150px;
+
+}
+.pizz2{
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+}
+.pizza3{
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+}
+.pizza4{
+    
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+}
+.pizza5{
+   
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+}
+.pizza-style{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    margin: 60px;
+    border: 50px;
+    border-radius: 100px;
+    
+}
+.btn-1{
+   height: 30px;
+   width: 45px;
+   border-radius: 5px;
+   margin-left: 90px;
+   background-color: gold;
+
+}
+.font-size{
+      font-size: larger;
+      color: rgb(247, 13, 60);
+}
+
+

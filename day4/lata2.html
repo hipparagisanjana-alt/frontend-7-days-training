@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let divtag = document.createElement("div")
+        document.body.appendChild(divtag);
+
+        let h1tag = document.createElement("h1");
+        h1tag.textContent = "hello good morrning"
+        divtag.appendChild(h1tag);
+
+        let changebutton = document.createElement("button");
+        changebutton.textContent ="changehedding"
+        changebutton.onclick=function(){
+            h1tag.textContent="hello good afternon"
+        }
+        divtag.appendChild(changebutton);
+
+        let gobackbutton = document.createElement("button");
+        gobackbutton.textContent ="goback"
+        gobackbutton.onclick=function(){
+            h1tag.textContent="hello good morrning"
+        }
+        divtag.appendChild(gobackbutton);
+
+    </script>
+    
+</body>
+</html>
+
+
+

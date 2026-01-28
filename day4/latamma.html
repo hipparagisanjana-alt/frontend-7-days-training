@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+<html lang="en">
+<head>
+    <title>ToDos List</title>
+</head>
+<body>
+    <div class="main-container">
+        <input type="text" placeholder="Enter your task" id="uservalue" >
+        <button onclick="status()">Add</button>
+        <h1 id="usertask"></h1>
+       
+    </div>
+        <script>
+            let userinput = document.getElementById("uservalue");//input
+           let userstatus = document.getElementById("usertask");//h1 tag
+           let arr=[];
+            function status(){
+                console.log("button clicked");
+             
+                 if(userinput.value===""){
+                alert("please enter any task");
+            }else{
+                // userstatus.textContent=userinput.value;
+                
+                arr.push(userinput.value);
+                console.log(arr);
+
+
+                
+            }
+            userinput.value=" ";
+
+            }
+             
+        </script>
+
+
+</body>
+</html>

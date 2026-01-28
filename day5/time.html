@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <script>
+   let count=0;
+     let timer = setInterval(()=>{
+        count=count+1;
+        if (count==4){ 
+            console.log("timer stop");
+            clearInterval(timer);
+        }else{
+            console.log("timer executed");
+        }
+        
+    },3000) ;
+
+    console.log(timer); 
+</script>
+</body>
+</html>

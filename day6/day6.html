@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        .main{
+           
+           display: flex;
+           flex-direction: row;
+           background-color: aqua;
+           width: 300px;
+           height: 300px;
+          
+        }
+        .college{
+            height: 200px;
+            width: 100px;
+            flex-direction: column;
+            display: flex;
+            gap: 50px;
+        }
+       
+        .box{
+            height: 50px;
+            width: 50px;
+            border: 2px solid black;
+            border-radius: 50px;
+            margin: 1%;
+        }
+    </style>
+</head>
+<body>
+     <h1>traffic-signls</h1>
+     <div class="main">
+   <div class="college">
+       <button  id="stop" onclick="stop()">stop</button>
+       <button id="ready" onclick="ready()">ready</button>
+      <button id="Go" onclick="Go()">Go</button>
+    </div>
+<div >
+    <div class="box" id="redlight"></div>
+    <div class="box" id="yellowlight" ></div>
+    <div class="box" id="greenlight"></div>
+   
+</div>
+  </div>
+  <script>
+    let stopbutton = document.getElementById("stop");
+    let readybutton = document.getElementById("ready");
+    let gobutton = document .getElementById("Go");
+
+    let redlight = document.getElementById("redlight");
+    let yellowlight = document.getElementById("yellowlight");
+    let greenlight = document.getElementById("greenlight");
+    
+    function stop(){
+        stopbutton.style.backgroundColor="red";
+        redlight.style.backgroundColor="red";
+         gobutton.style.backgroundColor="white";
+        greenlight.style.backgroundColor="white";
+         readybutton.style.backgroundColor="white";
+        yellowlight.style.backgroundColor="white";
+        
+    }
+       
+    function ready(){
+        readybutton.style.backgroundColor="yellow";
+        yellowlight.style.backgroundColor="yellow";
+        stopbutton.style.backgroundColor="white";
+        redlight.style.backgroundColor="white";
+        gobutton.style.backgroundColor="white";
+        greenlight.style.backgroundColor="white";
+    }
+
+       
+    function Go(){
+        gobutton.style.backgroundColor="green";
+        greenlight.style.backgroundColor="green";
+        stopbutton.style.backgroundColor="white";
+        redlight.style.backgroundColor="white";
+         readybutton.style.backgroundColor="white";
+        yellowlight.style.backgroundColor="white";
+    }
+
+
+
+  </script>
+</body>
+</html>

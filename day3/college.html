@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="main"></h1>
+    <button id="main"onclick="changeheding()">view</button>
+    <button id="main1"onclick="goback()"> go back</button>
+
+    <script src="demo.js"></script>
+     
+</body>
+
+<script>
+    let heding=document.getElementById("main")
+    heding.textContent="good morrning"
+    console.log(heding)
+
+    function changeheding(){
+
+        heding.textContent="i am sanjana";
+        document.getElementById("main").style.color="red"
+    }
+    function goback(){
+
+        heding.textContent="good morning";
+        document.getElementById("main1")
+        heding.style.color="black";
+    }
+
+
+</script>
+
+
+
+
+
+</html>

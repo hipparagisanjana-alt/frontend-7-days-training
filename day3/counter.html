@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>counter app</h1>
+        <p id="count">0</p>
+    </div>
+    <button onclick="increse()">increse </button>
+    <button onclick="reset()">reset</button>
+    <button onclick="decrese()">decrese</button>
+    
+    
+    <script>
+        let total=document.getElementById("count")
+        function increse(){
+            let prevvalue = parseInt(total.textContent);
+            let updatevalue = (prevvalue+1);
+            total.textContent=updatevalue;
+            }
+              function reset(){--
+                total.textContent=0;
+
+                   }
+                   function decrese(){
+                     let prevvalue = parseInt(total.textContent);
+            let updatevalue = (prevvalue-1);
+            total.textContent=updatevalue;
+
+                                 
+
+                   }
+    </script>
+    
+</body>
+</html>
